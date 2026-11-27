@@ -1,4 +1,4 @@
-#Hi, I'm Divya 👋
+Hi, I'm Divya 👋
 
 🎓 IT Undergraduate | Aspiring Software Developer
 
